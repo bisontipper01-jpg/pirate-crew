@@ -1456,20 +1456,20 @@
     "url": "https://hwen-cdn.blmarkbsk.xyz/hwen/channel/app/refMgA/ShieldWordRef.36e278.json"
   },
   {
-    "file": "capture/en/bundle.8debaa.js",
-    "last_modified": "Fri, 13 Nov 2026 07:11:35 GMT",
-    "sha256": "7d8705af05b561a08c3acb99690ddb4af25cad86cd9c79d066ca7a7338d94c6b",
-    "size": 7198707,
-    "status": 200,
-    "url": "https://hwen-cdn.blmarkbsk.xyz/hwen/channel/app/bundle.8debaa.js"
-  },
-  {
     "file": "capture/en/library.4c6181.js",
     "last_modified": "Thu, 12 Nov 2026 04:12:48 GMT",
     "sha256": "8b3366c45d54dac10d4f92bbb992ff323fa164d4952b38cc9b80c41cb8db8d91",
     "size": 757256,
     "status": 200,
     "url": "https://hwen-cdn.blmarkbsk.xyz/hwen/channel/app/library.4c6181.js"
+  },
+  {
+    "file": "capture/en/bundle.8debaa.js",
+    "last_modified": "Fri, 13 Nov 2026 07:11:35 GMT",
+    "sha256": "7d8705af05b561a08c3acb99690ddb4af25cad86cd9c79d066ca7a7338d94c6b",
+    "size": 7198707,
+    "status": 200,
+    "url": "https://hwen-cdn.blmarkbsk.xyz/hwen/channel/app/bundle.8debaa.js"
   },
   {
     "file": "capture/kr/version.json",
@@ -2192,19 +2192,19 @@
     "url": "https://hwkr-cdn.techplmnet.site/hwkr/channel/app/refMgA/ShieldWordRef.36e278.json"
   },
   {
-    "file": "capture/kr/bundle.8debaa.js",
-    "last_modified": "Fri, 13 Nov 2026 07:11:11 GMT",
-    "sha256": "7d8705af05b561a08c3acb99690ddb4af25cad86cd9c79d066ca7a7338d94c6b",
-    "size": 7198707,
-    "status": 200,
-    "url": "https://hwkr-cdn.techplmnet.site/hwkr/channel/app/bundle.8debaa.js"
-  },
-  {
     "file": "capture/kr/library.4c6181.js",
     "last_modified": "Thu, 12 Nov 2026 04:12:50 GMT",
     "sha256": "8b3366c45d54dac10d4f92bbb992ff323fa164d4952b38cc9b80c41cb8db8d91",
     "size": 757256,
     "status": 200,
     "url": "https://hwkr-cdn.techplmnet.site/hwkr/channel/app/library.4c6181.js"
+  },
+  {
+    "file": "capture/kr/bundle.8debaa.js",
+    "last_modified": "Fri, 13 Nov 2026 07:11:11 GMT",
+    "sha256": "7d8705af05b561a08c3acb99690ddb4af25cad86cd9c79d066ca7a7338d94c6b",
+    "size": 7198707,
+    "status": 200,
+    "url": "https://hwkr-cdn.techplmnet.site/hwkr/channel/app/bundle.8debaa.js"
   }
 ]
